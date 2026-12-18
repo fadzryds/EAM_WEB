@@ -1,0 +1,468 @@
+
+/* =====================================
+   GLOBAL
+===================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f2f7;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+/* =====================================
+   CONTAINER
+===================================== */
+.auth-container {
+    width: 100%;
+    max-width: 1250px;
+    height: 100vh;
+    height: 100dvh;
+    margin: auto;
+    overflow: hidden;
+}
+
+.auth-card {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    padding: clamp(18px, 3vw, 35px);
+    background: #f1f2f7;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* =====================================
+   LOGO
+===================================== */
+.auth-logo {
+    flex-shrink: 0;
+    margin-bottom: 10px;
+}
+
+.auth-logo img {
+    width: clamp(125px, 15vw, 180px);
+    height: auto;
+    object-fit: contain;
+}
+
+/* =====================================
+   CONTENT
+===================================== */
+.auth-content {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: clamp(25px, 5vw, 65px);
+    padding: 10px 3%;
+}
+
+/* =====================================
+   ILLUSTRATION
+===================================== */
+.auth-illustration {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 0;
+}
+
+.auth-illustration img {
+    width: 100%;
+    max-width: 430px;
+    max-height: 65vh;
+    object-fit: contain;
+}
+
+/* =====================================
+   LOGIN FORM
+===================================== */
+.auth-form {
+    width: 100%;
+    max-width: 380px;
+    margin: auto;
+}
+
+.auth-form h2 {
+    color: #252525;
+    font-size: clamp(21px, 2vw, 27px);
+    margin-bottom: 7px;
+}
+
+.auth-description {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   INPUT
+===================================== */
+.form-group {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 39px;
+    padding: 0 13px;
+    border: 1px solid #dedfe5;
+    border-radius: 5px;
+    background: transparent;
+    outline: none;
+    font-size: 11px;
+    color: #333;
+    transition: .2s;
+}
+
+.form-group input:focus {
+    border-color: #08a83b;
+}
+
+.password-group input {
+    padding-right: 40px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #777;
+    font-size: 13px;
+    padding: 5px;
+}
+
+.toggle-password:hover {
+    color: #08a83b;
+}
+
+/* =====================================
+   REMEMBER & FORGOT
+===================================== */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    margin: 10px 0 14px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #777;
+}
+
+.remember-me input {
+    accent-color: #08a83b;
+}
+
+.forgot-password {
+    color: #08a83b;
+    text-decoration: none;
+}
+
+/* =====================================
+   BUTTON LOGIN
+===================================== */
+.btn-login {
+    width: 100%;
+    height: 37px;
+    border: none;
+    border-radius: 4px;
+    background: #08a83b;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-login:hover {
+    background: #078c32;
+}
+
+/* =====================================
+   DIVIDER
+===================================== */
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 24px 0 17px;
+    color: #aaa;
+    font-size: 9px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.auth-register {
+    text-align: center;
+}
+
+.btn-register {
+    display: inline-block;
+    background: #ffa500;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 20px;
+    font-size: 10px;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.btn-register:hover {
+    background: #ed9400;
+}
+
+/* =====================================
+   ALERT
+===================================== */
+.alert {
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.alert-danger {
+    background: #ffe5e5;
+    color: #c62828;
+}
+
+.alert-success {
+    background: #eaf8ef;
+    color: #207544;
+    border: 1px solid #b7e4c7;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 20px;
+    }
+
+    .auth-content {
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+    .auth-illustration img {
+        max-width: 300px;
+    }
+
+    .auth-form {
+        max-width: 340px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+@media (max-width: 600px) {
+    .auth-card {
+        padding: 20px;
+    }
+
+    .auth-content {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr;
+        gap: 5px;
+    }
+
+    .auth-illustration {
+        display: none;
+    }
+
+    .auth-form {
+        max-width: 400px;
+        width: 100%;
+    }
+
+    .auth-form h2 {
+        font-size: 23px;
+    }
+
+    .auth-description {
+        font-size: 11px;
+    }
+
+    .auth-logo img {
+        width: 140px;
+    }
+}
+
+/* =====================================
+   SHORT SCREEN
+===================================== */
+@media (max-height: 600px) and (min-width: 601px) {
+    .auth-card {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .auth-logo img {
+        width: 120px;
+    }
+
+    .auth-content {
+        gap: 20px;
+    }
+
+    .auth-illustration img {
+        max-height: 55vh;
+    }
+
+    .auth-description {
+        margin-bottom: 12px;
+    }
+
+    .auth-divider {
+        margin: 15px 0 10px;
+    }
+}
+
+
+/* =====================================
+   SUCCESS NOTIFICATION
+===================================== */
+
+.alert-success {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    width: min(540px, calc(100vw - 40px));
+    min-height: 70px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 14px 16px;
+
+    background: #f0fbf4;
+    border: 1px solid #b9e8ca;
+    border-radius: 9px;
+
+    color: #176b3a;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        visibility 0.4s ease;
+}
+
+/* Ikon sukses */
+.alert-icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #d1f3df;
+    color: #159447;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+/* Pesan */
+.alert-message {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.alert-message strong {
+    font-size: 14px;
+    color: #176b3a;
+}
+
+.alert-message span {
+    color: #367653;
+}
+
+/* Tombol close */
+.alert-close {
+    border: none;
+    background: transparent;
+    color: #367653;
+    font-size: 21px;
+    cursor: pointer;
+    padding: 3px;
+    line-height: 1;
+}
+
+.alert-close:hover {
+    color: #d32f2f;
+}
+
+/* Animasi menghilang */
+.alert-success.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(30px);
+    pointer-events: none;
+}
+
+/* Responsive mobile */
+@media (max-width: 600px) {
+    .alert-success {
+        top: 15px;
+        right: 15px;
+        width: calc(100vw - 30px);
+        padding: 12px;
+    }
+
+    .alert-message {
+        font-size: 11px;
+    }
+
+    .alert-message strong {
+        font-size: 13px;
+    }
+}

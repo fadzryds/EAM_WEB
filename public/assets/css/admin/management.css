@@ -1,0 +1,420 @@
+
+/* =====================================================
+   MANAGEMENT PAGE
+===================================================== */
+
+.management-page {
+    width: 100%;
+    min-height: calc(100vh - 75px);
+    padding: 24px 28px 40px;
+    background: #f1f2f7;
+    color: #252a32;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.management-page * {
+    box-sizing: border-box;
+}
+
+/* BREADCRUMB */
+
+.management-page .management-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 25px;
+    font-size: 11px;
+    color: #08a834;
+}
+
+.management-page .management-breadcrumb strong {
+    font-weight: 600;
+}
+
+/* HEADING */
+
+.management-page .management-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.management-page .management-heading h1 {
+    margin: 0 0 7px;
+    font-size: 23px;
+    font-weight: 650;
+    color: #242832;
+}
+
+.management-page .management-heading p {
+    margin: 0;
+    color: #8b909b;
+    font-size: 12px;
+}
+
+/* TABS */
+
+.management-page .management-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    min-height: 49px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.management-page .management-tab {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 18px;
+    border-bottom: 2px solid transparent;
+    color: #555b65;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.management-page .management-tab:hover {
+    color: #08a834;
+    background: #fbfffc;
+}
+
+.management-page .management-tab.active {
+    color: #08a834;
+    border-bottom-color: #08a834;
+    font-weight: 600;
+}
+
+/* TOOLBAR */
+
+.management-page .management-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.management-page .management-search {
+    position: relative;
+    flex: 1;
+    max-width: 650px;
+}
+
+.management-page .management-search input {
+    width: 100%;
+    height: 43px;
+    padding: 0 15px 0 40px;
+    border: 1px solid #e8eaf0;
+    border-radius: 7px;
+    outline: none;
+    background: #ffffff;
+    color: #333842;
+    font-size: 12px;
+}
+
+.management-page .management-search input:focus {
+    border-color: #08a834;
+    box-shadow: 0 0 0 3px rgba(8, 168, 52, 0.08);
+}
+
+.management-page .management-search input::placeholder {
+    color: #a5a9b1;
+}
+
+.management-page .management-search-icon {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #667085;
+    font-size: 17px;
+    pointer-events: none;
+}
+
+.management-page .management-toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.management-page .management-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 0 16px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.management-page .management-button-primary {
+    background: #08a834;
+    color: #ffffff;
+}
+
+.management-page .management-button-primary:hover {
+    background: #078c2d;
+}
+
+.management-page .management-button-secondary {
+    background: #ffffff;
+    border-color: #e4e7ec;
+    color: #344054;
+}
+
+.management-page .management-button-secondary:hover {
+    border-color: #08a834;
+    color: #08a834;
+}
+
+/* TABLE CONTAINER */
+
+.management-page .management-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 9px;
+    border: 1px solid #edf0f4;
+}
+
+.management-page .management-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.management-page .management-table thead {
+    background: #fafafa;
+}
+
+.management-page .management-table th {
+    padding: 15px 14px;
+    color: #7b818c;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.management-page .management-table td {
+    padding: 15px 14px;
+    color: #444a55;
+    font-size: 11px;
+    border-bottom: 1px solid #f0f1f4;
+    vertical-align: middle;
+}
+
+.management-page .management-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.management-page .management-table tbody tr:hover {
+    background: #fbfdfb;
+}
+
+/* STATUS BADGE */
+
+.management-page .management-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #e9f8ee;
+    color: #078c2d;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.management-page .management-status.inactive {
+    background: #fff0f0;
+    color: #d14343;
+}
+
+.management-page .management-status.neutral {
+    background: #f0f1f4;
+    color: #667085;
+}
+
+/* ACTION BUTTONS */
+
+.management-page .management-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.management-page .management-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 27px;
+    padding: 0 10px;
+    border: 1px solid #dce1e7;
+    border-radius: 20px;
+    background: #ffffff;
+    color: #59616d;
+    text-decoration: none;
+    font-size: 9px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.management-page .management-action:hover {
+    border-color: #08a834;
+    color: #08a834;
+}
+
+.management-page .management-action.edit {
+    border-color: #dce1e7;
+    color: #667085;
+}
+
+.management-page .management-action.delete {
+    border-color: #f3caca;
+    color: #d14343;
+}
+
+.management-page .management-action.delete:hover {
+    background: #fff5f5;
+    border-color: #d14343;
+}
+
+/* EMPTY STATE */
+
+.management-page .management-empty {
+    padding: 45px 20px !important;
+    text-align: center;
+    color: #9298a3 !important;
+    font-size: 12px !important;
+}
+
+/* PAGINATION */
+
+.management-page .management-pagination {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 7px;
+    margin-top: 16px;
+}
+
+.management-page .management-pagination nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.management-page .management-pagination svg {
+    width: 15px;
+    height: 15px;
+}
+
+.management-page .management-pagination a,
+.management-page .management-pagination span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 30px;
+    height: 30px;
+    padding: 0 8px;
+    border: 1px solid #e3e6ec;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #606774;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.management-page .management-pagination [aria-current="page"] span {
+    background: #08a834;
+    border-color: #08a834;
+    color: #ffffff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .management-page {
+        padding: 18px 14px 30px;
+    }
+
+    .management-page .management-heading h1 {
+        font-size: 20px;
+    }
+
+    .management-page .management-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .management-page .management-search {
+        max-width: none;
+    }
+
+    .management-page .management-toolbar-actions {
+        justify-content: flex-end;
+    }
+
+    .management-page .management-tab {
+        padding: 13px 8px;
+        font-size: 10px;
+    }
+
+    .management-page .management-pagination {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .management-page .management-tabs {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .management-page .management-button {
+        padding: 0 11px;
+        font-size: 11px;
+    }
+}
+
+.management-page .management-alert {
+    padding: 12px 15px;
+    margin-bottom: 14px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.management-page .management-alert.success {
+    background: #e9f8ee;
+    color: #078c2d;
+}
+
+.management-page .management-alert.error {
+    background: #fff0f0;
+    color: #d14343;
+}
+
+.management-page .management-actions form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.management-page .management-actions button {
+    font-family: inherit;
+}

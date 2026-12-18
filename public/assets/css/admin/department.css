@@ -1,0 +1,346 @@
+
+.department-page {
+    width: 100%;
+    color: #263238;
+}
+
+.department-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.department-eyebrow {
+    display: block;
+    color: #08a834;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 7px;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+.department-heading h1 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.department-heading p {
+    margin: 7px 0 0;
+    color: #89939c;
+    font-size: 13px;
+}
+
+.department-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 0 17px;
+    border: 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.department-button.primary {
+    background: #08a834;
+    color: #fff;
+}
+
+.department-button.secondary {
+    background: #edf1f3;
+    color: #52606a;
+}
+
+.department-alert {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.department-alert.success {
+    background: #e9f8ee;
+    color: #078c2d;
+}
+
+.department-alert.error {
+    background: #fff0f0;
+    color: #d14343;
+}
+
+.department-toolbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.department-search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    width: 100%;
+}
+
+.department-search input,
+.department-search select {
+    min-height: 38px;
+    padding: 0 12px;
+    border: 1px solid #e2e7e9;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 12px;
+    outline: none;
+}
+
+.department-search input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.department-search button,
+.department-search a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 0 15px;
+    border: 0;
+    border-radius: 6px;
+    background: #08a834;
+    color: #fff;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.department-search a {
+    background: #edf1f3;
+    color: #52606a;
+}
+
+.department-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #edf0f2;
+    border-radius: 9px;
+}
+
+.department-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+}
+
+.department-table th {
+    padding: 15px;
+    background: #f8faf9;
+    color: #78848b;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.department-table td {
+    padding: 15px;
+    border-top: 1px solid #edf0f2;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.department-table td strong {
+    font-weight: 600;
+}
+
+.department-status {
+    display: inline-flex;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.department-status.active {
+    background: #e8f8ed;
+    color: #078c2d;
+}
+
+.department-status.inactive {
+    background: #fff0f0;
+    color: #d14343;
+}
+
+.department-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.department-actions form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.department-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 29px;
+    padding: 0 9px;
+    border: 0;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.department-action.detail {
+    background: #edf4ff;
+    color: #3975c6;
+}
+
+.department-action.edit {
+    background: #fff5e6;
+    color: #d38a19;
+}
+
+.department-action.delete {
+    background: #fff0f0;
+    color: #d14343;
+}
+
+.department-empty {
+    padding: 35px !important;
+    color: #929da3;
+    text-align: center;
+}
+
+.department-pagination {
+    margin-top: 18px;
+}
+
+.department-form-card,
+.department-detail-card {
+    padding: 25px;
+    background: #fff;
+    border: 1px solid #edf0f2;
+    border-radius: 9px;
+}
+
+.department-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.department-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.department-form-group.full {
+    grid-column: 1 / -1;
+}
+
+.department-form-group label {
+    color: #46535b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.department-form-group input,
+.department-form-group select,
+.department-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #e1e7e9;
+    border-radius: 6px;
+    background: #fff;
+    color: #263238;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.department-form-group input:focus,
+.department-form-group select:focus,
+.department-form-group textarea:focus {
+    border-color: #08a834;
+}
+
+.department-form-group textarea {
+    resize: vertical;
+}
+
+.department-error {
+    color: #d14343;
+    font-size: 11px;
+}
+
+.department-form-actions,
+.department-detail-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.department-detail-row {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 20px;
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0f2;
+    font-size: 12px;
+}
+
+.department-detail-row:last-of-type {
+    border-bottom: 0;
+}
+
+.department-detail-row span {
+    color: #89939c;
+}
+
+.department-detail-row strong {
+    color: #263238;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .department-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .department-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .department-form-group.full {
+        grid-column: auto;
+    }
+
+    .department-detail-row {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .department-form-card,
+    .department-detail-card {
+        padding: 17px;
+    }
+}

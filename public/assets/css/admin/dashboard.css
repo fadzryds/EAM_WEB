@@ -1,0 +1,471 @@
+/* =====================================
+   DASHBOARD VARIABLES & BASE
+===================================== */
+
+:root {
+    --hijau: #1fa65a;
+    --sisi: clamp(14px, 2.2vw, 44px);
+    --jarak: clamp(10px, 1.6vh, 14px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f1f3f9;
+    color: #222;
+}
+
+button,
+select {
+    font-family: inherit;
+}
+
+/* =====================================
+   DASHBOARD PAGE
+===================================== */
+
+.dashboard-page {
+    padding: clamp(8px, 1.6vh, 24px) var(--sisi);
+}
+
+/* TOOLBAR */
+
+.dashboard-page .dashboard-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: clamp(6px, 1vh, 10px);
+}
+
+.dashboard-page .period-select {
+    appearance: none;
+    width: 110px;
+    padding: 5px 32px 5px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23444' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center / 13px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* =====================================
+   SUMMARY CARDS
+===================================== */
+
+.dashboard-page .dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--jarak);
+    margin-bottom: var(--jarak);
+}
+
+.dashboard-page .stat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: clamp(70px, 11vh, 104px);
+    padding: 8px 20px 8px clamp(16px, 2vw, 32px);
+    background: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.dashboard-page .stat-card h2 {
+    font-size: clamp(24px, 4vh, 34px);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.dashboard-page .stat-card p {
+    color: #777;
+    font-size: clamp(11px, 1.7vh, 13px);
+}
+
+.dashboard-page .stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: clamp(40px, 6vh, 50px);
+    height: clamp(40px, 6vh, 50px);
+    border-radius: 50%;
+    background: #e9f8ef;
+    color: var(--hijau);
+}
+
+.dashboard-page .stat-icon svg {
+    width: 54%;
+    height: 54%;
+}
+
+/* =====================================
+   DASHBOARD PANELS
+===================================== */
+
+.dashboard-page .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--jarak);
+}
+
+.dashboard-page .panel {
+    min-width: 0;
+    padding: clamp(12px, calc(6vh - 27px), 28px) clamp(14px, 1.8vw, 30px) clamp(8px, 1.6vh, 18px);
+    background: #fff;
+    border-radius: 12px;
+}
+
+.dashboard-page .panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: clamp(8px, calc(4vh - 18px), 22px);
+}
+
+.dashboard-page .panel h3 {
+    font-size: clamp(16px, 2.6vh, 22px);
+    font-weight: 600;
+}
+
+.dashboard-page .panel-header a,
+.dashboard-page .dispatch-heading a {
+    color: var(--hijau);
+    font-size: 11px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.dashboard-page .panel-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: clamp(90px, 16vh, 180px);
+    padding: 15px;
+    background: #fafbfc;
+    border-radius: 8px;
+    color: #999;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* =====================================
+   DASHBOARD TABLE
+===================================== */
+
+.dashboard-page .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.dashboard-page table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.dashboard-page th,
+.dashboard-page td {
+    padding-left: clamp(6px, 0.8vw, 12px);
+    padding-right: clamp(6px, 0.8vw, 12px);
+    text-align: left;
+}
+
+.dashboard-page th {
+    padding-top: clamp(5px, calc(2.2vh - 8px), 14px);
+    padding-bottom: clamp(5px, calc(2.2vh - 8px), 14px);
+    background: #f7f8fa;
+    color: #777;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.dashboard-page th:first-child,
+.dashboard-page td:first-child {
+    padding-left: clamp(10px, 1.4vw, 22px);
+}
+
+.dashboard-page th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.dashboard-page th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.dashboard-page td {
+    padding-top: clamp(5px, calc(2.4vh - 8px), 16px);
+    padding-bottom: clamp(5px, calc(2.4vh - 8px), 16px);
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 11px;
+}
+
+.dashboard-page tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.dashboard-page .status-active {
+    color: var(--hijau);
+    font-weight: 500;
+}
+
+.dashboard-page .status-pending {
+    color: #e0b11e;
+    font-weight: 500;
+}
+
+/* STATUS MAINTENANCE */
+
+.dashboard-page .maintenance-pending,
+.dashboard-page .maintenance-progress,
+.dashboard-page .maintenance-complete {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.dashboard-page .maintenance-pending {
+    color: #111;
+}
+
+.dashboard-page .maintenance-progress {
+    color: #e0b11e;
+}
+
+.dashboard-page .maintenance-complete {
+    color: var(--hijau);
+}
+
+/* =====================================
+   LATEST DISPATCH
+===================================== */
+
+.dashboard-page .dispatch-panel {
+    display: flex;
+    gap: 16px;
+}
+
+.dashboard-page .dispatch-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(8px, calc(5vh - 22px), 26px);
+}
+
+.dashboard-page .dispatch-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.dashboard-page .dispatch-heading a {
+    margin-top: 4px;
+}
+
+.dashboard-page .dispatch-date {
+    color: #777;
+    font-size: 11px;
+}
+
+.dashboard-page .dispatch-info-item span {
+    display: block;
+    color: #777;
+    font-size: clamp(11px, 1.8vh, 13px);
+}
+
+.dashboard-page .dispatch-info-item h4 {
+    font-size: clamp(12px, 2.1vh, 15px);
+    font-weight: 400;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-page .dispatch-image {
+    position: relative;
+    flex: 0 0 45%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f8fa;
+    border-radius: 10px;
+}
+
+.dashboard-page .dispatch-image img {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: calc(100% - 24px);
+    height: calc(100% - 24px);
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.dashboard-page .image-placeholder {
+    padding: 12px;
+    color: #999;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+.dashboard-page .dashboard-toolbar,
+.dashboard-page .dashboard-cards,
+.dashboard-page .dashboard-grid {
+    animation: dashboard-muncul 0.35s ease backwards;
+}
+
+.dashboard-page .dashboard-cards {
+    animation-delay: 0.05s;
+}
+
+.dashboard-page .dashboard-grid {
+    animation-delay: 0.1s;
+}
+
+@keyframes dashboard-muncul {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+}
+
+.dashboard-page .stat-card.is-clicked {
+    animation: dashboard-klik-card 0.4s ease;
+}
+
+.dashboard-page .panel.is-clicked {
+    animation: dashboard-klik-panel 0.4s ease;
+}
+
+@keyframes dashboard-klik-card {
+    0% {
+        box-shadow: 0 0 0 0 rgba(31, 166, 90, 0.45);
+    }
+    40% {
+        transform: scale(0.96);
+    }
+    100% {
+        box-shadow: 0 0 0 10px rgba(31, 166, 90, 0);
+    }
+}
+
+@keyframes dashboard-klik-panel {
+    0% {
+        box-shadow: 0 0 0 0 rgba(31, 166, 90, 0.35);
+    }
+    40% {
+        transform: scale(0.99);
+    }
+    100% {
+        box-shadow: 0 0 0 8px rgba(31, 166, 90, 0);
+    }
+}
+
+/* =====================================
+   LOADING BAR
+===================================== */
+
+.loading-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    width: 100%;
+    height: 3px;
+    background: var(--hijau);
+    opacity: 0;
+    pointer-events: none;
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+.loading-bar.is-loading {
+    opacity: 1;
+    transform: scaleX(0.9);
+    transition: transform 8s cubic-bezier(0.1, 0.7, 0.1, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dashboard-page *,
+    .loading-bar {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* =====================================
+   RESPONSIVE DASHBOARD
+===================================== */
+
+@media (min-width: 961px) and (max-width: 1100px) {
+    .dashboard-page table {
+        white-space: nowrap;
+    }
+
+    .dashboard-page .panel {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .dashboard-page th,
+    .dashboard-page td {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .dashboard-page th:first-child,
+    .dashboard-page td:first-child {
+        padding-left: 8px;
+    }
+}
+
+@media (max-width: 960px) {
+    .dashboard-page .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard-page .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-page .stat-card {
+        padding: 12px 14px;
+    }
+
+    .dashboard-page .stat-card h2 {
+        font-size: 24px;
+    }
+
+    .dashboard-page .stat-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .dashboard-page table {
+        white-space: nowrap;
+    }
+
+    .dashboard-page .dispatch-panel {
+        flex-direction: column;
+    }
+
+    .dashboard-page .dispatch-image {
+        flex: 0 0 190px;
+    }
+}
+
+@media (max-width: 400px) {
+    .dashboard-page .dashboard-cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

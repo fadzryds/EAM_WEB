@@ -1,0 +1,620 @@
+/* =========================================================
+   INSTALASI - PAGE
+========================================================= */
+
+.instalasi-page {
+    width: 100%;
+    padding: 24px;
+    color: #263238;
+}
+
+.instalasi-page * {
+    box-sizing: border-box;
+}
+
+.instalasi-page .instalasi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.instalasi-page .instalasi-header h1 {
+    margin: 0 0 6px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #202b33;
+}
+
+.instalasi-page .instalasi-header p {
+    margin: 0;
+    color: #78838d;
+    font-size: 14px;
+}
+
+.instalasi-page .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.instalasi-page .btn-instalasi {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.instalasi-page .btn-primary {
+    background: #08a834;
+    color: #fff;
+}
+
+.instalasi-page .btn-primary:hover {
+    background: #078c2c;
+    color: #fff;
+}
+
+.instalasi-page .btn-reset {
+    background: #fff;
+    border-color: #dce2e7;
+    color: #52606b;
+}
+
+.instalasi-page .btn-reset:hover {
+    background: #f4f6f8;
+}
+
+.instalasi-page .btn-filter {
+    background: #263b50;
+    color: #fff;
+}
+
+.instalasi-page .btn-filter:hover {
+    background: #1b2d3e;
+}
+
+.instalasi-page .btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.instalasi-page .instalasi-card {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e8edf0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(25, 40, 55, 0.035);
+}
+
+.instalasi-page .form-card {
+    padding: 24px;
+}
+
+.instalasi-page .detail-card {
+    padding: 24px;
+}
+
+/* =========================================================
+   FILTER
+========================================================= */
+
+.instalasi-page .instalasi-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.instalasi-page .filter-search {
+    flex: 1;
+}
+
+.instalasi-page .filter-search input {
+    width: 100%;
+}
+
+.instalasi-page .filter-status {
+    width: 190px;
+}
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.instalasi-page .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.instalasi-page .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.instalasi-page .form-group label {
+    color: #34424d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.instalasi-page .form-group label span {
+    color: #e04444;
+}
+
+.instalasi-page .form-group input,
+.instalasi-page .form-group select,
+.instalasi-page .form-group textarea,
+.instalasi-page .instalasi-filter input,
+.instalasi-page .instalasi-filter select {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #dce3e8;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #263238;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.instalasi-page .form-group textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+.instalasi-page .form-group input:focus,
+.instalasi-page .form-group select:focus,
+.instalasi-page .form-group textarea:focus,
+.instalasi-page .instalasi-filter input:focus,
+.instalasi-page .instalasi-filter select:focus {
+    border-color: #08a834;
+    box-shadow: 0 0 0 3px rgba(8, 168, 52, 0.09);
+}
+
+.instalasi-page .form-group input:disabled {
+    background: #f3f5f6;
+    color: #78838d;
+}
+
+.instalasi-page .form-full {
+    grid-column: 1 / -1;
+}
+
+/* =========================================================
+   FORM SECTION
+========================================================= */
+
+.instalasi-page .form-section-title {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #edf0f2;
+    color: #263b50;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.instalasi-page .form-subtitle {
+    color: #87919a;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.instalasi-page .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* =========================================================
+   UNIT SELECTION
+========================================================= */
+
+.instalasi-page .unit-selection {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.instalasi-page .unit-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #e1e7eb;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.instalasi-page .unit-option:hover {
+    border-color: #08a834;
+    background: #f8fff9;
+}
+
+.instalasi-page .unit-option input {
+    width: 17px;
+    height: 17px;
+    margin-top: 3px;
+    accent-color: #08a834;
+    flex-shrink: 0;
+}
+
+.instalasi-page .unit-option-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.instalasi-page .unit-option-content strong {
+    color: #263b50;
+    font-size: 13px;
+}
+
+.instalasi-page .unit-option-content span {
+    color: #52606b;
+    font-size: 13px;
+}
+
+.instalasi-page .unit-option-content small {
+    color: #8a959e;
+    font-size: 11px;
+}
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.instalasi-page .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.instalasi-page .instalasi-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.instalasi-page .instalasi-table thead {
+    background: #f5f8f7;
+}
+
+.instalasi-page .instalasi-table th {
+    padding: 14px 13px;
+    color: #52606b;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 1px solid #e6ebee;
+}
+
+.instalasi-page .instalasi-table td {
+    padding: 14px 13px;
+    color: #53616c;
+    font-size: 12px;
+    border-bottom: 1px solid #edf0f2;
+    vertical-align: middle;
+}
+
+.instalasi-page .instalasi-table tbody tr:hover {
+    background: #fafcfb;
+}
+
+.instalasi-page .ticket-number {
+    color: #087f31 !important;
+    font-weight: 700;
+}
+
+.instalasi-page .empty-table {
+    padding: 30px !important;
+    color: #89939b !important;
+    text-align: center;
+}
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.instalasi-page .status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.instalasi-page .status-pending {
+    background: #fff4d8;
+    color: #a66a00;
+}
+
+.instalasi-page .status-progress {
+    background: #e5f1ff;
+    color: #1765ae;
+}
+
+.instalasi-page .status-complete {
+    background: #e1f7e8;
+    color: #16833a;
+}
+
+.instalasi-page .status-cancelled {
+    background: #ffe7e7;
+    color: #c03939;
+}
+
+.instalasi-page .status-default {
+    background: #edf0f2;
+    color: #59636b;
+}
+
+/* =========================================================
+   ACTION
+========================================================= */
+
+.instalasi-page .action-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.instalasi-page .action-group form {
+    margin: 0;
+}
+
+.instalasi-page .action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 30px;
+    padding: 6px 9px;
+    border: none;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.instalasi-page .action-detail {
+    background: #e8f2ff;
+    color: #1765ae;
+}
+
+.instalasi-page .action-edit {
+    background: #fff4dc;
+    color: #a66a00;
+}
+
+.instalasi-page .action-delete {
+    background: #ffe8e8;
+    color: #c03939;
+}
+
+/* =========================================================
+   DETAIL
+========================================================= */
+
+.instalasi-page .detail-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.instalasi-page .detail-heading h2 {
+    margin: 6px 0 0;
+    color: #263b50;
+    font-size: 20px;
+}
+
+.instalasi-page .detail-label {
+    color: #87919a;
+    font-size: 12px;
+}
+
+.instalasi-page .detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.instalasi-page .detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.instalasi-page .detail-item span {
+    color: #89939b;
+    font-size: 12px;
+}
+
+.instalasi-page .detail-item strong {
+    color: #34424d;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.instalasi-page .detail-full {
+    grid-column: 1 / -1;
+}
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.instalasi-page .alert-instalasi {
+    margin-bottom: 18px;
+    padding: 13px 16px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.instalasi-page .alert-success {
+    background: #e6f7eb;
+    color: #167b36;
+    border: 1px solid #c9ebd3;
+}
+
+.instalasi-page .alert-error {
+    background: #fff0f0;
+    color: #b83232;
+    border: 1px solid #f3d0d0;
+}
+
+.instalasi-page .alert-instalasi ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+}
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+.instalasi-page .instalasi-pagination {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 992px) {
+    .instalasi-page {
+        padding: 18px;
+    }
+
+    .instalasi-page .unit-selection {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .instalasi-page .instalasi-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .instalasi-page .instalasi-filter {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .instalasi-page .filter-status {
+        width: 100%;
+    }
+
+    .instalasi-page .form-grid,
+    .instalasi-page .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .instalasi-page .form-full,
+    .instalasi-page .detail-full {
+        grid-column: auto;
+    }
+
+    .instalasi-page .detail-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .instalasi-page .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .instalasi-page .form-actions .btn-instalasi {
+        width: 100%;
+    }
+
+    .instalasi-page .header-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .instalasi-page {
+        padding: 12px;
+    }
+
+    .instalasi-page .instalasi-card {
+        padding: 15px;
+    }
+
+    .instalasi-page .instalasi-header h1 {
+        font-size: 21px;
+    }
+
+    .instalasi-page .btn-instalasi {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .instalasi-page .action-group {
+        flex-wrap: wrap;
+    }
+}
+
+.instalasi-page .unit-option.unit-disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    background: #f5f5f5;
+}
+
+.instalasi-page .unit-option.unit-disabled input {
+    cursor: not-allowed;
+}
+
+.instalasi-page .unit-availability {
+    display: inline-block;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.instalasi-page .unit-option:not(.unit-disabled) .unit-availability {
+    color: #08A834;
+}
